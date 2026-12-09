@@ -1,9 +1,9 @@
 {
-  "id": "/e/leo-e-ju",
-  "name": "FeedFesta — Casamento Léo & Ju",
+  "id": "/",
+  "name": "FeedFesta",
   "short_name": "FeedFesta",
   "description": "O feed ao vivo da sua festa. Câmera, pilha de fotos, missões e telão em tempo real.",
-  "start_url": "/e/leo-e-ju",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
