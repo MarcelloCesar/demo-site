@@ -1,4 +1,4 @@
-const CACHE_NAME = 'feedfesta-shell-v4';
+const CACHE_NAME = 'feedfesta-shell-v5';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(self.skipWaiting());
@@ -24,7 +24,7 @@ self.addEventListener('fetch', (event) => {
     const slug = slugMatch ? decodeURIComponent(slugMatch[1]).trim().toLowerCase() : '';
     const name = url.searchParams.get('name') || 'FeedFesta';
     const gt = url.searchParams.get('gt') || '';
-    const basePath = slug ? `/e/${encodeURIComponent(slug)}` : '/';
+    const basePath = slug ? `/e/${encodeURIComponent(slug)}` : '/e/churrasco-enfermagem';
     const startUrl = gt ? `${basePath}?ff_gt=${encodeURIComponent(gt)}` : basePath;
 
     const manifest = {
@@ -62,7 +62,7 @@ self.addEventListener('push', (event) => {
   let payload = {
     title: 'Hora do Feed!',
     body: 'Seja Real — mostre o que está acontecendo na sua mesa agora!',
-    url: '/',
+    url: '/e/churrasco-enfermagem',
   };
 
   if (event.data) {
@@ -81,14 +81,14 @@ self.addEventListener('push', (event) => {
       tag: 'feedfesta-mission-alert',
       renotify: true,
       vibrate: [180, 80, 180],
-      data: { url: payload.url || '/' },
+      data: { url: payload.url || '/e/churrasco-enfermagem' },
     })
   );
 });
 
 self.addEventListener('notificationclick', (event) => {
   event.notification.close();
-  const targetUrl = event.notification.data?.url || '/';
+  const targetUrl = event.notification.data?.url || '/e/churrasco-enfermagem';
 
   event.waitUntil(
     self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clients) => {
