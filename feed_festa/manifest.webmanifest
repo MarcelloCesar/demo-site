@@ -1,9 +1,9 @@
 {
-  "id": "/e/churrasco-enfermagem",
-  "name": "FeedFesta — Churrasco Enfermagem",
+  "id": "/",
+  "name": "FeedFesta — O feed ao vivo da sua festa",
   "short_name": "FeedFesta",
   "description": "O feed ao vivo da sua festa. Câmera, pilha de fotos, missões e telão em tempo real.",
-  "start_url": "/e/churrasco-enfermagem",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
