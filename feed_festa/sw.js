@@ -1,4 +1,4 @@
-const CACHE_NAME = 'feedfesta-shell-v6';
+const CACHE_NAME = 'feedfesta-shell-v7';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(self.skipWaiting());
@@ -21,7 +21,7 @@ self.addEventListener('push', (event) => {
   let payload = {
     title: 'Hora do Feed!',
     body: 'Seja Real — mostre o que está acontecendo na sua mesa agora!',
-    url: '/e/churrasco-enfermagem',
+    url: '/',
   };
 
   if (event.data) {
@@ -40,14 +40,14 @@ self.addEventListener('push', (event) => {
       tag: 'feedfesta-mission-alert',
       renotify: true,
       vibrate: [180, 80, 180],
-      data: { url: payload.url || '/e/churrasco-enfermagem' },
+      data: { url: payload.url || '/' },
     })
   );
 });
 
 self.addEventListener('notificationclick', (event) => {
   event.notification.close();
-  const targetUrl = event.notification.data?.url || '/e/churrasco-enfermagem';
+  const targetUrl = event.notification.data?.url || '/';
 
   event.waitUntil(
     self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clients) => {
