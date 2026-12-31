@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /e/
+Disallow: /telao/
+Disallow: /admin/
+Disallow: /futuro/
+Disallow: /onboarding
+Disallow: /manifest/
+Disallow: /ff/
+Disallow: /auth/
+Disallow: /ws/
